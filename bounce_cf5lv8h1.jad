@@ -1,0 +1,9 @@
+Plaintext
+
+MIDlet-Name: Bounce
+MIDlet-Version: 1.0.0
+MIDlet-Vendor: Nokia
+MIDlet-Jar-URL: bounce_cf5lv8h1.jar
+MIDlet-Jar-Size: 57344
+MicroEdition-Profile: MIDP-1.0
+MicroEdition-Configuration: CLDC-1.0

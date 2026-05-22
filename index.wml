@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml">
+<wml>
+<card id="main" title="Games">
+<p align="center">
+<a href="bounce_cf5lv8h1.jad">1 Bounce</a><br/>
+<a href="spaceimpac_1r68zdc8.jad">2 Space</a><br/>
+<a href="nokiamobil_h8pwsr2z.jad">3 Mobile</a>
+</p>
+</card>
+</wml>

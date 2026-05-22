@@ -1,0 +1,9 @@
+Plaintext
+
+MIDlet-Name: Nokia Mobile Game
+MIDlet-Version: 1.0.0
+MIDlet-Vendor: Nokia
+MIDlet-Jar-URL: nokiamobil_h8pwsr2z.jar
+MIDlet-Jar-Size: 45056
+MicroEdition-Profile: MIDP-1.0
+MicroEdition-Configuration: CLDC-1.0
